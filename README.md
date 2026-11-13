@@ -154,8 +154,8 @@ If you find this work useful, please cite:
 
 ```bibtex
 @inproceedings{rethinkingcd2026,
-  title     = {Rethinking the Effectiveness of Contrastive Decoding in Mitigating Hallucinations in MLLMs},
-  author    = {Arnav Bendre, Guneesh Gupta, Shreyansh Modi, Kavish Grover, Chayan Aggarwal},
+  title     = {Rethinking the Effectiveness of Contrastive Decoding in Mitigating Hallucinations in {MLLMs}},
+  author    = {Bendre, Arnav and Gupta, Guneesh and Modi, Shreyansh and Grover, Kavish and Aggarwal, Chayan},
   booktitle = {NeurIPS 2026 Workshop on VLM4RWD},
   year      = {2026}
 }
